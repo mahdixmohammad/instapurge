@@ -177,7 +177,7 @@ async function deleteChat() {
 		while (del) {
 			let conversation = document.getElementsByClassName(
 				"x78zum5 xdt5ytf x1iyjqo2 xs83m0k x1xzczws x6ikm8r x1odjw0f x1n2onr6 xh8yej3 x16o0dkt"
-			)[1];
+			)[0];
 			let messages = conversation.querySelectorAll('[data-release-focus-from="CLICK"]');
 			await deleteMessages(conversation, messages); // wait for each message to be deleted before continuing
 
